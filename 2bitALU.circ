@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="2.7.1" version="1.0">
+This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
+<lib desc="#Wiring" name="0">
+    <tool name="Splitter">
+      <a name="facing" val="west"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1">
+    <tool name="AND Gate">
+      <a name="inputs" val="2"/>
+    </tool>
+    <tool name="OR Gate">
+      <a name="inputs" val="2"/>
+    </tool>
+  </lib>
+  <lib desc="#Plexers" name="2">
+    <tool name="Multiplexer">
+      <a name="select" val="2"/>
+    </tool>
+  </lib>
+  <lib desc="#Arithmetic" name="3">
+    <tool name="Adder">
+      <a name="width" val="1"/>
+    </tool>
+  </lib>
+  <lib desc="#Memory" name="4"/>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#Base" name="6">
+    <tool name="Text Tool">
+      <a name="text" val=""/>
+      <a name="font" val="SansSerif plain 12"/>
+      <a name="halign" val="center"/>
+      <a name="valign" val="base"/>
+    </tool>
+  </lib>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool lib="6" map="Button2" name="Menu Tool"/>
+    <tool lib="6" map="Button3" name="Menu Tool"/>
+    <tool lib="6" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="6" name="Poke Tool"/>
+    <tool lib="6" name="Edit Tool"/>
+    <tool lib="6" name="Text Tool">
+      <a name="text" val=""/>
+      <a name="font" val="SansSerif plain 12"/>
+      <a name="halign" val="center"/>
+      <a name="valign" val="base"/>
+    </tool>
+    <sep/>
+    <tool lib="0" name="Pin">
+      <a name="width" val="2"/>
+      <a name="tristate" val="false"/>
+    </tool>
+    <tool lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </tool>
+    <tool lib="1" name="NOT Gate"/>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="circuit" val="main"/>
+    <a name="clabel" val=""/>
+    <a name="clabelup" val="east"/>
+    <a name="clabelfont" val="Segoe UI bold 14"/>
+    <wire from="(700,270)" to="(700,280)"/>
+    <wire from="(600,310)" to="(720,310)"/>
+    <wire from="(720,310)" to="(720,320)"/>
+    <wire from="(740,340)" to="(740,350)"/>
+    <wire from="(740,370)" to="(740,380)"/>
+    <wire from="(700,270)" to="(720,270)"/>
+    <wire from="(450,360)" to="(470,360)"/>
+    <wire from="(470,300)" to="(470,310)"/>
+    <wire from="(470,330)" to="(470,340)"/>
+    <wire from="(450,360)" to="(450,400)"/>
+    <wire from="(530,170)" to="(530,240)"/>
+    <wire from="(360,340)" to="(360,350)"/>
+    <wire from="(350,350)" to="(360,350)"/>
+    <wire from="(600,280)" to="(700,280)"/>
+    <wire from="(360,270)" to="(470,270)"/>
+    <wire from="(360,310)" to="(470,310)"/>
+    <wire from="(360,340)" to="(470,340)"/>
+    <wire from="(350,400)" to="(450,400)"/>
+    <wire from="(690,270)" to="(700,270)"/>
+    <wire from="(720,320)" to="(730,320)"/>
+    <wire from="(600,340)" to="(740,340)"/>
+    <wire from="(600,370)" to="(740,370)"/>
+    <comp lib="0" loc="(740,380)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="CarryOut"/>
+      <a name="labelloc" val="east"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(540,160)" name="Pin">
+      <a name="width" val="2"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="Carry in"/>
+      <a name="labelloc" val="north"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(360,310)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="Bivert"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(350,400)" name="Pin">
+      <a name="width" val="2"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="Operation"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(360,270)" name="Pin">
+      <a name="width" val="2"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="A"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(720,270)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="width" val="2"/>
+      <a name="label" val="Result"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(350,350)" name="Pin">
+      <a name="width" val="2"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(730,320)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="Zero"/>
+      <a name="labelloc" val="east"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp loc="(530,260)" name="2 Bit ALU"/>
+    <comp lib="0" loc="(740,350)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="OverFlow"/>
+      <a name="labelloc" val="east"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+  </circuit>
+  <circuit name="1 Bit ALU">
+    <a name="circuit" val="1 Bit ALU"/>
+    <a name="clabel" val="carry in"/>
+    <a name="clabelup" val="north"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <appear>
+      <polyline fill="none" points="459,243 464,242" stroke="#000000"/>
+      <rect fill="none" height="74" stroke="#000000" width="118" x="397" y="219"/>
+      <text font-family="Segoe UI" font-size="14" font-weight="bold" text-anchor="middle" x="452" y="261">1bit ALU</text>
+      <circ-port height="10" pin="930,280" width="10" x="515" y="245"/>
+      <circ-port height="8" pin="120,210" width="8" x="456" y="286"/>
+      <circ-port height="8" pin="230,660" width="8" x="496" y="286"/>
+      <circ-port height="8" pin="250,210" width="8" x="396" y="266"/>
+      <circ-port height="8" pin="300,210" width="8" x="456" y="216"/>
+      <circ-port height="8" pin="700,620" width="8" x="396" y="246"/>
+      <circ-port height="8" pin="520,630" width="8" x="426" y="286"/>
+      <circ-anchor facing="east" height="6" width="6" x="457" y="237"/>
+    </appear>
+    <wire from="(680,270)" to="(680,280)"/>
+    <wire from="(650,300)" to="(650,310)"/>
+    <wire from="(870,280)" to="(870,290)"/>
+    <wire from="(300,430)" to="(480,430)"/>
+    <wire from="(870,280)" to="(930,280)"/>
+    <wire from="(350,530)" to="(400,530)"/>
+    <wire from="(620,310)" to="(620,440)"/>
+    <wire from="(450,240)" to="(450,250)"/>
+    <wire from="(480,460)" to="(480,470)"/>
+    <wire from="(350,530)" to="(350,540)"/>
+    <wire from="(250,250)" to="(250,330)"/>
+    <wire from="(240,560)" to="(240,640)"/>
+    <wire from="(520,440)" to="(620,440)"/>
+    <wire from="(130,530)" to="(130,550)"/>
+    <wire from="(350,280)" to="(460,280)"/>
+    <wire from="(300,210)" to="(300,430)"/>
+    <wire from="(650,260)" to="(650,280)"/>
+    <wire from="(130,550)" to="(230,550)"/>
+    <wire from="(250,450)" to="(480,450)"/>
+    <wire from="(250,330)" to="(480,330)"/>
+    <wire from="(350,280)" to="(350,370)"/>
+    <wire from="(720,290)" to="(870,290)"/>
+    <wire from="(260,540)" to="(350,540)"/>
+    <wire from="(350,370)" to="(350,530)"/>
+    <wire from="(700,310)" to="(700,600)"/>
+    <wire from="(250,210)" to="(250,250)"/>
+    <wire from="(650,280)" to="(680,280)"/>
+    <wire from="(620,310)" to="(650,310)"/>
+    <wire from="(650,300)" to="(680,300)"/>
+    <wire from="(500,580)" to="(520,580)"/>
+    <wire from="(450,240)" to="(460,240)"/>
+    <wire from="(530,350)" to="(600,350)"/>
+    <wire from="(340,280)" to="(350,280)"/>
+    <wire from="(510,260)" to="(650,260)"/>
+    <wire from="(120,520)" to="(130,520)"/>
+    <wire from="(230,640)" to="(240,640)"/>
+    <wire from="(600,290)" to="(600,350)"/>
+    <wire from="(400,470)" to="(480,470)"/>
+    <wire from="(120,210)" to="(120,520)"/>
+    <wire from="(160,530)" to="(230,530)"/>
+    <wire from="(600,290)" to="(680,290)"/>
+    <wire from="(520,580)" to="(520,630)"/>
+    <wire from="(400,470)" to="(400,530)"/>
+    <wire from="(350,370)" to="(480,370)"/>
+    <wire from="(250,330)" to="(250,450)"/>
+    <wire from="(250,250)" to="(450,250)"/>
+    <wire from="(500,460)" to="(500,580)"/>
+    <comp lib="0" loc="(300,210)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="Carry in"/>
+      <a name="labelloc" val="north"/>
+      <a name="labelfont" val="Segoe UI bolditalic 12"/>
+    </comp>
+    <comp lib="0" loc="(930,280)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="Output"/>
+      <a name="labelloc" val="east"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="3" loc="(520,440)" name="Adder">
+      <a name="width" val="1"/>
+    </comp>
+    <comp lib="1" loc="(530,350)" name="OR Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="2" loc="(720,290)" name="Multiplexer">
+      <a name="select" val="2"/>
+    </comp>
+    <comp lib="1" loc="(160,530)" name="NOT Gate"/>
+    <comp lib="0" loc="(120,210)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+      <a name="labelloc" val="north"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="2" loc="(260,540)" name="Multiplexer"/>
+    <comp lib="0" loc="(230,660)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="Brivert"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(700,620)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="width" val="2"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="Operation"/>
+      <a name="labelloc" val="south"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="1" loc="(510,260)" name="AND Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="0" loc="(520,630)" name="Pin">
+      <a name="facing" val="north"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="CarryOut"/>
+      <a name="labelloc" val="south"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(250,210)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="A"/>
+      <a name="labelloc" val="north"/>
+      <a name="labelfont" val="Segoe Print bold 14"/>
+    </comp>
+  </circuit>
+  <circuit name="2 Bit ALU">
+    <a name="circuit" val="2 Bit ALU"/>
+    <a name="clabel" val=""/>
+    <a name="clabelup" val="east"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <appear>
+      <path d="M431,220 Q435,230 439,220" fill="none" stroke="#808080" stroke-width="2"/>
+      <rect fill="none" height="60" stroke="#000000" stroke-width="2" width="30" x="52" y="40"/>
+      <rect fill="none" height="160" rx="10" ry="10" stroke="#000000" width="126" x="361" y="197"/>
+      <text font-family="Segoe UI" font-size="14" font-weight="bold" text-anchor="middle" x="410" y="250">2 bit ALU</text>
+      <circ-port height="8" pin="960,250" width="8" x="486" y="326"/>
+      <circ-port height="8" pin="160,280" width="8" x="356" y="226"/>
+      <circ-port height="8" pin="180,340" width="8" x="356" y="256"/>
+      <circ-port height="8" pin="160,410" width="8" x="356" y="286"/>
+      <circ-port height="8" pin="330,620" width="8" x="356" y="316"/>
+      <circ-port height="10" pin="1090,350" width="10" x="485" y="235"/>
+      <circ-port height="10" pin="1180,480" width="10" x="485" y="265"/>
+      <circ-port height="10" pin="880,610" width="10" x="485" y="295"/>
+      <circ-port height="8" pin="580,150" width="8" x="416" y="196"/>
+      <circ-anchor facing="east" height="6" width="6" x="417" y="217"/>
+    </appear>
+    <wire from="(520,500)" to="(520,510)"/>
+    <wire from="(740,370)" to="(740,570)"/>
+    <wire from="(760,290)" to="(760,490)"/>
+    <wire from="(940,260)" to="(940,270)"/>
+    <wire from="(940,320)" to="(940,330)"/>
+    <wire from="(820,610)" to="(880,610)"/>
+    <wire from="(500,380)" to="(550,380)"/>
+    <wire from="(260,280)" to="(260,290)"/>
+    <wire from="(260,400)" to="(260,410)"/>
+    <wire from="(780,290)" to="(840,290)"/>
+    <wire from="(280,260)" to="(450,260)"/>
+    <wire from="(570,530)" to="(570,560)"/>
+    <wire from="(820,490)" to="(1050,490)"/>
+    <wire from="(280,400)" to="(380,400)"/>
+    <wire from="(330,340)" to="(330,560)"/>
+    <wire from="(600,530)" to="(600,610)"/>
+    <wire from="(1050,490)" to="(1050,500)"/>
+    <wire from="(1080,460)" to="(1080,470)"/>
+    <wire from="(780,290)" to="(780,370)"/>
+    <wire from="(440,410)" to="(440,500)"/>
+    <wire from="(160,280)" to="(260,280)"/>
+    <wire from="(380,310)" to="(380,400)"/>
+    <wire from="(450,260)" to="(450,490)"/>
+    <wire from="(780,240)" to="(780,280)"/>
+    <wire from="(280,410)" to="(440,410)"/>
+    <wire from="(520,510)" to="(540,510)"/>
+    <wire from="(580,150)" to="(580,260)"/>
+    <wire from="(760,290)" to="(780,290)"/>
+    <wire from="(180,340)" to="(330,340)"/>
+    <wire from="(780,280)" to="(810,280)"/>
+    <wire from="(1000,350)" to="(1090,350)"/>
+    <wire from="(780,370)" to="(940,370)"/>
+    <wire from="(920,470)" to="(1080,470)"/>
+    <wire from="(500,340)" to="(500,380)"/>
+    <wire from="(380,310)" to="(520,310)"/>
+    <wire from="(1050,490)" to="(1080,490)"/>
+    <wire from="(820,490)" to="(820,610)"/>
+    <wire from="(440,500)" to="(520,500)"/>
+    <wire from="(260,290)" to="(520,290)"/>
+    <wire from="(740,240)" to="(740,290)"/>
+    <wire from="(550,330)" to="(550,380)"/>
+    <wire from="(590,370)" to="(590,420)"/>
+    <wire from="(920,420)" to="(920,470)"/>
+    <wire from="(590,420)" to="(920,420)"/>
+    <wire from="(620,370)" to="(740,370)"/>
+    <wire from="(1140,480)" to="(1180,480)"/>
+    <wire from="(330,620)" to="(640,620)"/>
+    <wire from="(330,340)" to="(500,340)"/>
+    <wire from="(740,240)" to="(780,240)"/>
+    <wire from="(330,560)" to="(570,560)"/>
+    <wire from="(640,290)" to="(740,290)"/>
+    <wire from="(640,570)" to="(740,570)"/>
+    <wire from="(660,490)" to="(760,490)"/>
+    <wire from="(1080,490)" to="(1080,500)"/>
+    <wire from="(160,410)" to="(260,410)"/>
+    <wire from="(580,330)" to="(580,370)"/>
+    <wire from="(450,490)" to="(540,490)"/>
+    <wire from="(620,330)" to="(620,370)"/>
+    <wire from="(640,530)" to="(640,570)"/>
+    <wire from="(590,420)" to="(590,460)"/>
+    <wire from="(810,280)" to="(810,320)"/>
+    <wire from="(600,610)" to="(820,610)"/>
+    <wire from="(810,280)" to="(840,280)"/>
+    <wire from="(810,320)" to="(940,320)"/>
+    <wire from="(640,570)" to="(640,620)"/>
+    <wire from="(860,270)" to="(940,270)"/>
+    <wire from="(580,370)" to="(590,370)"/>
+    <wire from="(590,460)" to="(600,460)"/>
+    <comp loc="(580,280)" name="1 Bit ALU"/>
+    <comp lib="0" loc="(1090,350)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="Zero"/>
+      <a name="labelloc" val="east"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(330,620)" name="Pin">
+      <a name="width" val="2"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="Operation"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="1" loc="(1000,350)" name="NOR Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="1" loc="(1140,480)" name="XOR Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="0" loc="(580,150)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="CarryIn"/>
+      <a name="labelloc" val="north"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(1180,480)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="OverFlow"/>
+      <a name="labelloc" val="east"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(260,280)" name="Splitter"/>
+    <comp lib="0" loc="(880,610)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="CarryOut"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(180,340)" name="Pin">
+      <a name="tristate" val="false"/>
+      <a name="label" val="Bivert"/>
+      <a name="labelfont" val="Segoe UI bold 13"/>
+    </comp>
+    <comp lib="0" loc="(160,280)" name="Pin">
+      <a name="width" val="2"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="A"/>
+      <a name="labelfont" val="Segoe UI bold 13"/>
+    </comp>
+    <comp lib="0" loc="(860,270)" name="Splitter">
+      <a name="facing" val="west"/>
+    </comp>
+    <comp lib="0" loc="(260,420)" name="Splitter"/>
+    <comp loc="(600,480)" name="1 Bit ALU">
+      <a name="labelfont" val="Segoe UI plain 12"/>
+    </comp>
+    <comp lib="0" loc="(960,250)" name="Pin">
+      <a name="width" val="2"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="Result"/>
+      <a name="labelloc" val="east"/>
+      <a name="labelfont" val="Segoe UI bold 14"/>
+    </comp>
+    <comp lib="0" loc="(160,410)" name="Pin">
+      <a name="width" val="2"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+      <a name="labelfont" val="Segoe UI bold 13"/>
+    </comp>
+  </circuit>
+</project>
